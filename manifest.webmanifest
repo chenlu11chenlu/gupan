@@ -1,0 +1,20 @@
+{
+  "name": "固盘助手 · 固定资产盘点",
+  "short_name": "固盘助手",
+  "description": "审计现场固定资产盘点工具：离线可用、扫码定位、拍照水印、纯本地存储，数据不出手机。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f4ef",
+  "theme_color": "#0f6b55",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
